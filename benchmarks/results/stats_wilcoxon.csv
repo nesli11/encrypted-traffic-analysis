@@ -1,0 +1,9 @@
+task,data,mean_diff,xgb_wins,n,p_value
+A1_vpn_detection,dedup,0.0057,10,10,0.002
+A1_vpn_detection,raw,0.004,9,10,0.0195
+A2_nonvpn_7class,dedup,0.0209,10,10,0.002
+A2_nonvpn_7class,raw,0.0183,10,10,0.002
+A2_vpn_7class,dedup,0.0172,10,10,0.002
+A2_vpn_7class,raw,0.0172,10,10,0.002
+B_14class,dedup,0.0231,10,10,0.002
+B_14class,raw,0.0174,10,10,0.002
