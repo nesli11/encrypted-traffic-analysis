@@ -36,6 +36,7 @@ fig, ax = plt.subplots(figsize=(size, size))
 ConfusionMatrixDisplay(cm, display_labels=le.classes_).plot(
     ax=ax, cmap="Greys", values_format=".2f", colorbar=False)
 plt.setp(ax.get_xticklabels(), rotation=45, ha="right")
-ax.set_title(f"XGBoost confusion matrix (row-normalized)\n{TASK}")fig.tight_layout()
+ax.set_title(f"XGBoost confusion matrix (row-normalized)\n{TASK}")
+fig.tight_layout()
 (ROOT / "figures").mkdir(exist_ok=True)
 fig.savefig(ROOT / "figures" / f"cm_{TASK}.png", dpi=300)
