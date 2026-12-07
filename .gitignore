@@ -5,3 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 notes/
 .pytest_cache/
+
+artifacts/
