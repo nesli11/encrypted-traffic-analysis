@@ -11,4 +11,8 @@ python benchmarks/ablation.py                      # feature-group ablation, 5 s
 python benchmarks/confusion.py A2_vpn_7class
 python benchmarks/confusion.py A2_nonvpn_7class
 
+python -m eta train --task A1_vpn_detection        # CLI modeli + demo CSV
+python -m eta evaluate --task A1_vpn_detection     # güven eşiği / FP-FN tablosu
+python -m pytest -q                                # testler
+
 echo "Tamam: sonuçlar benchmarks/results, figürler figures klasöründe."
