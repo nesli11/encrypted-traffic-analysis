@@ -25,7 +25,7 @@ def cmd_train(args):
     classes = sorted(y.unique())
     y_int = y.map({c: i for i, c in enumerate(classes)})
     X_tr, X_te, y_tr, y_te = train_test_split(
-        X, y_int, test_size=0.3, stratify=y_int, random_state=args.seed
+        X, y_int, test_size=0.2, stratify=y_int, random_state=args.seed
     )
     model = get_models(args.seed)["XGBoost"]
     model.fit(X_tr, y_tr)
