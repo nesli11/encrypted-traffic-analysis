@@ -1,0 +1,10 @@
+*
+!docker/
+!docker/requirements.txt
+!src/
+!eta/
+!tests/
+!benchmarks/
+!reproduce.sh
+**/__pycache__/
+**/*.pyc
