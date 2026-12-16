@@ -16,5 +16,5 @@ jobs:
       - run: python -m compileall -q src eta benchmarks tests
       - run: ruff check --select E9,F63,F7,F82 src eta benchmarks tests
       - run: python -m pytest -q
-      - run: docker build -f docker/Dockerfile -t eta-local .
+      - run: docker build --build-arg PYTHON_IMAGE=mirror.gcr.io/library/python:3.11-slim -f docker/Dockerfile -t eta-local .
       - run: docker run --rm eta-local
